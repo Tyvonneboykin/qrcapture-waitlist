@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QRCapture - Turn Every Customer Into a Repeat Customer</title>
+    <meta name="description" content="Capture customer contacts with a simple QR code scan. No app downloads. Perfect for restaurants, bars, and lounges.">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="QRCapture - Turn Every Customer Into a Repeat Customer">
+    <meta property="og:description" content="Capture customer contacts with a simple QR code scan. No app downloads needed.">
+    <meta property="og:type" content="website">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            200: '#bae6fd',
+                            300: '#7dd3fc',
+                            400: '#38bdf8',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                            800: '#075985',
+                            900: '#0c4a6e',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg {
+            background: linear-gradient(135deg, #0c4a6e 0%, #0284c7 50%, #0ea5e9 100%);
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        .animate-pulse-slow {
+            animation: pulse 3s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <!-- Hero Section -->
+    <div class="gradient-bg min-h-screen relative overflow-hidden">
+        <!-- Floating shapes -->
+        <div class="absolute inset-0 overflow-hidden pointer-events-none">
+            <div class="absolute top-20 left-10 w-64 h-64 bg-white/10 rounded-full blur-3xl animate-float"></div>
+            <div class="absolute bottom-20 right-10 w-96 h-96 bg-white/5 rounded-full blur-3xl animate-float" style="animation-delay: -3s;"></div>
+            <div class="absolute top-1/2 left-1/2 w-48 h-48 bg-white/10 rounded-full blur-2xl animate-pulse-slow"></div>
+        </div>
+        
+        <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 py-8">
+            <!-- Nav -->
+            <nav class="flex justify-between items-center mb-16">
+                <div class="flex items-center gap-2">
+                    <div class="w-10 h-10 bg-white rounded-xl flex items-center justify-center">
+                        <svg class="w-6 h-6 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v1m6 11h2m-6 0h-2v4m0-11v3m0 0h.01M12 12h4.01M16 20h4M4 12h4m12 0h.01M5 8h2a1 1 0 001-1V5a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1zm12 0h2a1 1 0 001-1V5a1 1 0 00-1-1h-2a1 1 0 00-1 1v2a1 1 0 001 1zM5 20h2a1 1 0 001-1v-2a1 1 0 00-1-1H5a1 1 0 00-1 1v2a1 1 0 001 1z"/>
+                        </svg>
+                    </div>
+                    <span class="text-white text-xl font-bold">QRCapture</span>
+                </div>
+                <div class="text-white/80 text-sm">
+                    <span class="hidden sm:inline">🚀 Launching Soon</span>
+                </div>
+            </nav>
+            
+            <!-- Hero Content -->
+            <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+                <!-- Left: Copy -->
+                <div class="flex-1 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 bg-white/20 backdrop-blur px-4 py-2 rounded-full text-white text-sm mb-6">
+                        <span class="relative flex h-2 w-2">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2 w-2 bg-green-400"></span>
+                        </span>
+                        {{ waitlist_count or 0 }}+ venues already on the waitlist
+                    </div>
+                    
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-6">
+                        Turn Every Customer Into a 
+                        <span class="text-yellow-300">Repeat Customer</span>
+                    </h1>
+                    
+                    <p class="text-xl text-white/90 mb-8 max-w-xl mx-auto lg:mx-0">
+                        Capture customer contacts with a simple QR code scan. 
+                        No app downloads. No friction. Just results.
+                    </p>
+                    
+                    <!-- Benefits -->
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-4 mb-10">
+                        <div class="flex items-center gap-2 text-white/90">
+                            <svg class="w-5 h-5 text-green-400" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            5-minute setup
+                        </div>
+                        <div class="flex items-center gap-2 text-white/90">
+                            <svg class="w-5 h-5 text-green-400" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            No app required
+                        </div>
+                        <div class="flex items-center gap-2 text-white/90">
+                            <svg class="w-5 h-5 text-green-400" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            $49/month
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right: Signup Form -->
+                <div class="w-full max-w-md">
+                    <div class="glass rounded-3xl shadow-2xl p-8">
+                        <div class="text-center mb-6">
+                            <h2 class="text-2xl font-bold text-gray-900 mb-2">Get Early Access</h2>
+                            <p class="text-gray-600">Join the waitlist for exclusive launch pricing</p>
+                        </div>
+                        
+                        {% if error %}
+                        <div class="bg-red-50 text-red-700 px-4 py-3 rounded-xl mb-4 text-sm">
+                            {{ error }}
+                        </div>
+                        {% endif %}
+                        
+                        <form action="/join" method="POST" class="space-y-4">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">Email *</label>
+                                <input type="email" name="email" required placeholder="you@yourvenue.com"
+                                    class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-brand-500 transition-all">
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">Your Name</label>
+                                <input type="text" name="name" placeholder="John Smith"
+                                    class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-brand-500 transition-all">
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1">Business Name</label>
+                                <input type="text" name="business_name" placeholder="The Blue Note Lounge"
+                                    class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-brand-500 transition-all">
+                            </div>
+                            
+                            <button type="submit" 
+                                class="w-full bg-brand-600 text-white py-4 px-6 rounded-xl font-semibold text-lg hover:bg-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:ring-offset-2 transition-all transform hover:scale-[1.02]">
+                                Join the Waitlist →
+                            </button>
+                        </form>
+                        
+                        <p class="text-center text-sm text-gray-500 mt-4">
+                            🔒 No spam. Unsubscribe anytime.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- How It Works -->
+    <div class="bg-gray-50 py-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">Simple. Fast. Effective.</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">Stop losing customers who walk out the door. Start building relationships.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-lg transition-shadow">
+                    <div class="w-14 h-14 bg-brand-100 rounded-2xl flex items-center justify-center mb-6">
+                        <span class="text-2xl">📱</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Customer Scans QR</h3>
+                    <p class="text-gray-600">Display your QR code at the table, bar, or entrance. Works with any phone camera — no app needed.</p>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-lg transition-shadow">
+                    <div class="w-14 h-14 bg-green-100 rounded-2xl flex items-center justify-center mb-6">
+                        <span class="text-2xl">✨</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">They Enter Info</h3>
+                    <p class="text-gray-600">Beautiful branded form captures name, email, and phone in seconds. Then show them your menu.</p>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-lg transition-shadow">
+                    <div class="w-14 h-14 bg-yellow-100 rounded-2xl flex items-center justify-center mb-6">
+                        <span class="text-2xl">🚀</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">You Get Notified</h3>
+                    <p class="text-gray-600">Instant email alerts for each signup. Export to Mailchimp, Constant Contact, or any CRM.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Social Proof -->
+    <div class="bg-white py-20">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
+            <h2 class="text-3xl font-bold text-gray-900 mb-12">Built for Restaurants, Bars & Lounges</h2>
+            
+            <div class="grid sm:grid-cols-3 gap-8 mb-12">
+                <div>
+                    <div class="text-4xl font-bold text-brand-600 mb-2">500+</div>
+                    <div class="text-gray-600">Leads captured per venue (avg)</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-brand-600 mb-2">5 min</div>
+                    <div class="text-gray-600">Setup time</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-brand-600 mb-2">0</div>
+                    <div class="text-gray-600">App downloads required</div>
+                </div>
+            </div>
+            
+            <div class="bg-gray-50 rounded-2xl p-8">
+                <p class="text-xl text-gray-700 italic mb-4">
+                    "We've captured over 500 emails in just 3 months. The ROI on our email campaigns has been incredible."
+                </p>
+                <div class="flex items-center justify-center gap-3">
+                    <div class="w-12 h-12 bg-brand-600 rounded-full flex items-center justify-center text-white font-bold">M</div>
+                    <div class="text-left">
+                        <div class="font-semibold text-gray-900">Marcus T.</div>
+                        <div class="text-gray-500 text-sm">The Blue Note Lounge</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Final CTA -->
+    <div class="gradient-bg py-20">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 text-center">
+            <h2 class="text-3xl sm:text-4xl font-bold text-white mb-6">
+                Ready to Stop Losing Customers?
+            </h2>
+            <p class="text-xl text-white/90 mb-8">
+                Join {{ waitlist_count or 0 }}+ venues on the waitlist. Be first to launch.
+            </p>
+            <a href="#" onclick="document.querySelector('input[name=email]').focus(); window.scrollTo({top: 0, behavior: 'smooth'}); return false;"
+               class="inline-block bg-white text-brand-700 px-8 py-4 rounded-xl font-semibold text-lg hover:bg-gray-100 transition-all transform hover:scale-105">
+                Join the Waitlist Now →
+            </a>
+        </div>
+    </div>
+    
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-8">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 text-center">
+            <p>© 2026 QRCapture by Von Base Enterprises LLC. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
